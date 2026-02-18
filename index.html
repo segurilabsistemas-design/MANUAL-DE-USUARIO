@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Procesos y Funciones - SEGURILAB</title>
+    <style>
+        @media print {
+            .page-break {
+                page-break-before: always;
+            }
+
+            @page {
+                margin: 2cm;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #0066cc;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: #0066cc;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            background: #f0f8ff;
+            border-left: 4px solid #0066cc;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .info-box strong {
+            color: #0066cc;
+        }
+
+        h2 {
+            color: #0066cc;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        h4 {
+            color: #555;
+            font-size: 1.1em;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .screenshot-placeholder {
+            background: #f9f9f9;
+            border: 2px dashed #ccc;
+            padding: 60px 20px;
+            text-align: center;
+            margin: 20px 0;
+            color: #999;
+            font-style: italic;
+        }
+
+        .screenshot {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .screenshot img {
+            max-width: 100%;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .screenshot-caption {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #666;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th {
+            background: #0066cc;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .success-box {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+            text-align: center;
+            color: #666;
+        }
+
+        .signature-section {
+            margin-top: 60px;
+            padding-top: 30px;
+        }
+
+        .signature-line {
+            border-top: 2px solid #333;
+            width: 300px;
+            margin: 50px auto 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- PORTADA -->
+        <div class="header">
+            <h1>MANUAL DE PROCESOS Y FUNCIONES</h1>
+            <div class="subtitle">ÁREA DE SISTEMAS - SEGURILAB</div>
+            <div class="info-box">
+                <strong>Elaborado por:</strong> Dany Jhoel Fernández Jumbo<br>
+                <strong>Cargo:</strong> Técnico de Sistemas / Analista de TI<br>
+                <strong>Fecha:</strong> Febrero 2026<br>
+                <strong>Locaciones:</strong> Quito, Lago Agrio, Michelena, Jipijapa
+            </div>
+        </div>
+
+        <!-- ÍNDICE -->
+        <div class="page-break"></div>
+        <h2>ÍNDICE</h2>
+        <ul style="list-style: none;">
+            <li><strong>1.</strong> Infraestructura de Red</li>
+            <li style="margin-left: 20px;">1.1 Administración de Equipos Mikrotik</li>
+            <li style="margin-left: 20px;">1.2 Firewall Sophos</li>
+            <li style="margin-left: 20px;">1.3 VPN</li>
+            <li style="margin-left: 20px;">1.4 Zimbra - Correos Empresariales</li>
+            <li><strong>2.</strong> Soporte Técnico</li>
+            <li><strong>3.</strong> Desarrollo de Software</li>
+            <li><strong>4.</strong> CRM y Automatización</li>
+            <li><strong>5.</strong> Gestión de Datos</li>
+            <li><strong>6.</strong> Proyectos Especiales</li>
+            <li><strong>7.</strong> Credenciales y Accesos</li>
+            <li><strong>8.</strong> Documentación Técnica</li>
+            <li><strong>9.</strong> Contactos Importantes</li>
+            <li><strong>10.</strong> Recomendaciones para Continuidad</li>
+        </ul>
+
+        <!-- SECCIÓN 1: INFRAESTRUCTURA -->
+        <!-- SECCIÓN ZIMBRA -->
+        <div class="page-break"></div>
+        <h2>ZIMBRA - GESTIÓN DE CORREOS EMPRESARIALES</h2>
+
+        <h3>¿Qué es Zimbra?</h3>
+        <p>Zimbra es el servidor de correo empresarial utilizado en SEGURILAB para la creación y administración de
+            cuentas de correo corporativas.</p>
+
+        <h3>Proceso de creación de cuentas</h3>
+
+        <div class="info-box">
+            <strong>Formato estándar:</strong><br>
+            • <strong>Usuario:</strong> inicial_nombre.apellido (ejemplo: d.fernandez)<br>
+            • <strong>Dominio:</strong> @segurilab.ec<br>
+            • <strong>Correo completo:</strong> d.fernandez@segurilab.ec
+        </div>
+
+        <h4>Registro en Excel:</h4>
+        <p>Se mantiene un archivo Excel con las siguientes columnas:</p>
+        <table>
+            <tr>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Usuario</th>
+                <th>Contraseña Inicial</th>
+            </tr>
+            <tr>
+                <td>Dany</td>
+                <td>Fernández</td>
+                <td>d.fernandez</td>
+                <td>[contraseña]</td>
+            </tr>
+            <tr>
+                <td>José</td>
+                <td>Gallardo</td>
+                <td>j.gallardo</td>
+                <td>[contraseña]</td>
+            </tr>
+            <tr>
+                <td>María</td>
+                <td>Torres</td>
+                <td>m.torres</td>
+                <td>[contraseña]</td>
+            </tr>
+        </table>
+
+        <h3>Tareas que se realizan en Zimbra:</h3>
+        <ul>
+            <li><strong>Creación de nuevas cuentas de correo</strong> para empleados nuevos</li>
+            <li><strong>Reseteo de contraseñas</strong> cuando los usuarios las olvidan</li>
+            <li><strong>Configuración de alias de correo</strong> (correos alternativos para la misma cuenta)</li>
+            <li><strong>Gestión de listas de distribución</strong> (grupos como ventas@segurilab.ec)</li>
+            <li><strong>Configuración de cuotas de almacenamiento</strong> por usuario</li>
+            <li><strong>Backup y restauración de buzones</strong> cuando hay problemas</li>
+            <li><strong>Eliminación de cuentas</strong> de empleados que ya no trabajan</li>
+            <li><strong>Configuración de reglas de correo</strong> y filtros anti-spam</li>
+            <li><strong>Monitoreo del servidor de correo</strong> (espacio, rendimiento)</li>
+            <li><strong>Soporte a usuarios</strong> con problemas de envío/recepción</li>
+        </ul>
+
+        <div class="screenshot">
+            <img src="1.png" alt="Panel de administración Zimbra">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+        </div>
+
+        <div class="screenshot">
+            <img src="2.png" alt="Panel de administración Zimbra" style="width: 800px;">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+        </div>
+        <!-- SECCIÓN NEXTCLOUD/NUBE -->
+        <div class="page-break"></div>
+        <h2>NEXTCLOUD - ALMACENAMIENTO EN LA NUBE CORPORATIVA</h2>
+
+        <h3>¿Qué es Nextcloud?</h3>
+        <p>Nextcloud es el servidor de almacenamiento en la nube privada utilizado en SEGURILAB para compartir archivos,
+            documentos y colaboración entre equipos.</p>
+
+        <h3>Funciones principales:</h3>
+
+        <div class="info-box">
+            <strong>Acceso:</strong> https://nube.segurilab.ec:8443/settings/users<br>
+            <strong>Usuarios:</strong> Todo el personal de SEGURILAB
+        </div>
+
+        <h3>Tareas de administración en Nextcloud:</h3>
+
+        <h4>Gestión de Usuarios</h4>
+        <ul>
+            <li><strong>Creación de cuentas</strong> para nuevos empleados</li>
+            <li><strong>Asignación de cuotas de almacenamiento</strong> por usuario o departamento</li>
+            <li><strong>Gestión de grupos</strong> (Administración, Médico, Laboratorio, Comercial, etc.)</li>
+            <li><strong>Reseteo de contraseñas</strong></li>
+            <li><strong>Desactivación de cuentas</strong> de empleados que salen</li>
+        </ul>
+
+        <h4>Carpetas Compartidas</h4>
+        <ul>
+            <li><strong>Creación de carpetas departamentales</strong> con permisos específicos</li>
+            <li><strong>Configuración de permisos</strong> (lectura, escritura, compartir)</li>
+            <li><strong>Carpetas compartidas por sede</strong> (Quito, Lago Agrio, Michelena, Jipijapa)</li>
+            <li><strong>Links de compartición externa</strong> para clientes o proveedores</li>
+        </ul>
+
+        <h4>Sincronización y Backups</h4>
+        <ul>
+            <li><strong>Cliente de escritorio</strong> - Instalación y configuración en PCs</li>
+            <li><strong>App móvil</strong> - Soporte iOS/Android</li>
+            <li><strong>Backups automáticos</strong> del servidor Nextcloud</li>
+            <li><strong>Versionado de archivos</strong> - Recuperación de versiones anteriores</li>
+            <li><strong>Papelera de reciclaje</strong> - Recuperación de archivos eliminados</li>
+        </ul>
+
+        <h4>Seguridad y Monitoreo</h4>
+        <ul>
+            <li><strong>Logs de acceso</strong> y actividad de usuarios</li>
+            <li><strong>Control de sesiones activas</strong></li>
+            <li><strong>Autenticación de dos factores (2FA)</strong> para usuarios administrativos</li>
+            <li><strong>Cifrado de archivos</strong> en reposo y en tránsito</li>
+            <li><strong>Monitoreo de espacio en disco</strong> del servidor</li>
+        </ul>
+
+        <h4>Integraciones</h4>
+        <ul>
+            <li><strong>Nextcloud Office</strong> - Edición colaborativa de documentos</li>
+            <li><strong>Calendario compartido</strong> para equipos</li>
+            <li><strong>Contactos sincronizados</strong></li>
+            <li><strong>Nextcloud Talk</strong> - Videoconferencias (si está habilitado)</li>
+        </ul>
+
+        <h3>Estructura de carpetas recomendada:</h3>
+        <table>
+            <tr>
+                <th>Carpeta</th>
+                <th>Descripción</th>
+                <th>Permisos</th>
+            </tr>
+            <tr>
+                <td>/Administración</td>
+                <td>Documentos administrativos y contables</td>
+                <td>Solo personal administrativo</td>
+            </tr>
+            <tr>
+                <td>/Médico</td>
+                <td>Protocolos, documentos médicos</td>
+                <td>Personal médico y administración</td>
+            </tr>
+            <tr>
+                <td>/Laboratorio</td>
+                <td>Resultados, calibraciones de equipos</td>
+                <td>Personal de laboratorio</td>
+            </tr>
+            <tr>
+                <td>/Comercial</td>
+                <td>Propuestas, contratos, presentaciones</td>
+                <td>Equipo comercial</td>
+            </tr>
+            <tr>
+                <td>/Sistemas</td>
+                <td>Documentación técnica, manuales</td>
+                <td>Personal de sistemas</td>
+            </tr>
+            <tr>
+                <td>/Compartido</td>
+                <td>Archivos de acceso general</td>
+                <td>Todos los usuarios</td>
+            </tr>
+        </table>
+
+        <div class="warning-box">
+            <strong>⚠️ IMPORTANTE:</strong>
+            <ul>
+                <li>Backups del servidor se realizan diariamente a las [hora]</li>
+                <li>Ubicación de backups: [especificar ubicación]</li>
+                <li>Retención de backups: 30 días</li>
+            </ul>
+        </div>
+
+        <div class="screenshot">
+            <img src="3.png" alt="Panel de administración Zimbra" style="width: 800px;">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+        </div>
+
+        <div class="screenshot">
+            <img src="4.png" alt="Panel de administración Zimbra" style="width: 800px;">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+        </div>
+        <div class="screenshot">
+            <img src="5.png" alt="Panel de administración Zimbra" style="width: 800px;">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+        </div>
+
+        <!-- SECCIÓN MEDESP -->
+        <div class="page-break"></div>
+        <h2>MEDESP - SISTEMA DE GESTIÓN DE PACIENTES</h2>
+
+        <h3>¿Qué es MedEsp?</h3>
+        <p>MedEsp es el sistema principal de gestión de pacientes utilizado en SEGURILAB para registro de pacientes,
+            citas, resultados de exámenes y facturación médica.</p>
+
+        <h3>Módulos principales:</h3>
+
+        <div class="info-box">
+            <strong>Acceso:</strong> https://medesp.segurilab.ec/login<br>
+            <strong>Links datllado de las capacitaciones:</strong> https://nube.segurilab.ec:8443/s/orQf4G4dcMWanrk<br>
+            <strong>Usuarios:</strong> Personal médico, laboratorio, recepción, facturación
+        </div>
+
+        <h3>Funciones del sistema:</h3>
+
+        <h4>Gestión de Pacientes</h4>
+        <ul>
+            <li><strong>Registro de pacientes nuevos</strong> con datos personales completos</li>
+            <li><strong>Historial clínico</strong> de cada paciente</li>
+            <li><strong>Búsqueda rápida</strong> por cédula, nombre o código de paciente</li>
+            <li><strong>Actualización de datos</strong> de contacto y dirección</li>
+        </ul>
+
+        <h4>Citas y Turnos</h4>
+        <ul>
+            <li><strong>Agendamiento de citas</strong> médicas y de laboratorio</li>
+            <li><strong>Integración con sistema de turnos</strong> (turnero)</li>
+            <li><strong>Recordatorios automáticos</strong> por WhatsApp/SMS</li>
+            <li><strong>Gestión de disponibilidad</strong> de médicos por sede</li>
+            <li><strong>Calendario de citas</strong> por sede y especialidad</li>
+        </ul>
+
+
+        <h4>Gestión de Usuarios</h4>
+        <ul>
+            <li><strong>Creación de cuentas</strong> para nuevo personal</li>
+            <li><strong>Asignación de permisos</strong> por rol (médico, laboratorista, recepcionista, admin)</li>
+            <li><strong>Reseteo de contraseñas</strong></li>
+            <li><strong>Configuración de perfiles</strong> por sede</li>
+        </ul>
+
+        <h4>Soporte a Usuarios</h4>
+        <ul>
+            <li><strong>Capacitación</strong> a personal nuevo en uso del sistema</li>
+            <li><strong>Resolución de errores</strong> de facturación o registro</li>
+            <li><strong>Recuperación de datos</strong> eliminados accidentalmente</li>
+            <li><strong>Configuración de impresoras</strong> para impresión de facturas y resultados</li>
+            <li><strong>Soporte remoto</strong> a sedes (Lago Agrio, Michelena, Jipijapa)</li>
+        </ul>
+
+
+        <div class="screenshot">
+            <img src="6.png" alt="Panel de administración Zimbra" style="width: 800px;">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+        </div>
+
+        <div class="screenshot">
+            <img src="7.png" alt="Panel de administración Zimbra" style="width: 800px;">
+            <div class="screenshot-caption">Interface de creación de cuentas de correo</div>
+            <!-- SECCIÓN BITRIX24 -->
+            <div class="page-break"></div>
+            <h2>BITRIX24 - CRM Y GESTIÓN COMERCIAL</h2>
+
+            <h3>¿Qué es Bitrix24?</h3>
+            <p>Bitrix24 es la plataforma de CRM (Customer Relationship Management) utilizada en SEGURILAB para la
+                gestión del equipo comercial, seguimiento de clientes, automatización de procesos de ventas y
+                comunicación con clientes.</p>
+
+            <h3>Información del sistema:</h3>
+
+            <div class="info-box">
+                <strong>Acceso:</strong>
+                https://www.bitrix24.net/oauth/authorize/?user_lang=la&client_id=b24.6669e026620790.93980011&redirect_uri=https%3A%2F%2Fsegurilab.bitrix24.es%2Fauth%2F%3Fauth_service_id%3DBitrix24Net%26sessid%3D3604dfd63399138cdb87ce07ca2fd56c%26backurl%3D%252Fcrm%252Fdeal%252Flist%252F&scope=auth,profile&response_type=code&mode=page&state=s1.0.89ad29d5263d6846bd408a61b231671ac7cfa8b958424cf4171f94fe&logout=yes<br>
+                <strong>Usuarios:</strong> Equipo comercial, gerencia, administración
+
+            </div>
+
+            <h3>Módulos implementados:</h3>
+
+            <h4>CRM - Gestión de Clientes</h4>
+            <ul>
+                <li><strong>Base de datos de empresas</strong> cliente y prospecto</li>
+                <li><strong>Contactos de decisores</strong> por empresa</li>
+                <li><strong>Sectorización geográfica</strong> de empresas por zonas de Quito y otras ciudades</li>
+                <li><strong>Segmentación por industria</strong> y tamaño de empresa</li>
+                <li><strong>Historial completo</strong> de interacciones con cada cliente</li>
+                <li><strong>Documentos adjuntos</strong> (contratos, propuestas, cotizaciones)</li>
+            </ul>
+
+            <h4>Pipeline de Ventas</h4>
+            <ul>
+                <li><strong>Etapas del embudo de ventas:</strong>
+                    <ul>
+                        <li>Lead nuevo</li>
+                        <li>Contacto inicial</li>
+                        <li>Reunión agendada</li>
+                        <li>Propuesta enviada</li>
+                        <li>Negociación</li>
+                        <li>Cierre ganado/perdido</li>
+                    </ul>
+                </li>
+                <li><strong>Asignación automática</strong> de leads según sector geográfico</li>
+                <li><strong>Recordatorios automáticos</strong> de seguimiento</li>
+                <li><strong>Probabilidad de cierre</strong> por etapa</li>
+            </ul>
+
+            <h4>Sistema de Comisiones</h4>
+            <ul>
+                <li><strong>Cálculo automático de comisiones</strong> por ejecutivo comercial</li>
+                <li><strong>Porcentajes diferenciados</strong> según tipo de cliente (nuevo, recurrente)</li>
+                <li><strong>Metas mensuales</strong> por vendedor</li>
+                <li><strong>Reportes de comisiones</strong> para área de finanzas</li>
+                <li><strong>Histórico de ventas</strong> por ejecutivo</li>
+            </ul>
+
+            <h4>KPIs y Reportes</h4>
+            <ul>
+                <li><strong>Dashboard comercial</strong> con métricas en tiempo real</li>
+                <li><strong>Tasa de conversión</strong> por etapa del embudo</li>
+                <li><strong>Tiempo promedio de cierre</strong></li>
+                <li><strong>Ventas por ejecutivo</strong> (diario, semanal, mensual)</li>
+                <li><strong>Forecasting de ventas</strong></li>
+                <li><strong>Análisis de pérdidas</strong> (motivos de rechazo)</li>
+                <li><strong>Reportes exportables</strong> a Excel</li>
+            </ul>
+
+            <h4>Automatizaciones Configuradas</h4>
+            <ul>
+                <li><strong>Asignación automática de leads</strong> según criterios geográficos</li>
+                <li><strong>Emails automáticos</strong> de bienvenida a nuevos leads</li>
+                <li><strong>Recordatorios de seguimiento</strong> cuando un lead lleva X días sin contacto</li>
+                <li><strong>Notificaciones al gerente</strong> cuando un deal supera cierto monto</li>
+                <li><strong>Cambio automático de etapa</strong> según acciones realizadas</li>
+                <li><strong>Creación automática de tareas</strong> para el equipo</li>
+            </ul>
+
+            <h4>Integración con WhatsApp Business</h4>
+            <ul>
+                <li><strong>API de WhatsApp</strong> conectada al CRM</li>
+                <li><strong>Conversaciones centralizadas</strong> en Bitrix24</li>
+                <li><strong>Historial de mensajes</strong> guardado en cada contacto/empresa</li>
+                <li><strong>Plantillas de mensajes</strong> pre-aprobadas por Meta</li>
+                <li><strong>Envío masivo de mensajes</strong> (respetando políticas de WhatsApp)</li>
+                <li><strong>Chatbot básico</strong> para respuestas automáticas</li>
+            </ul>
+
+            <h3>Tareas de administración en Bitrix24:</h3>
+
+            <h4>Gestión de Usuarios</h4>
+            <ul>
+                <li><strong>Creación de cuentas</strong> para nuevos ejecutivos comerciales</li>
+                <li><strong>Asignación de permisos</strong> por rol (vendedor, supervisor, administrador)</li>
+                <li><strong>Configuración de territorios</strong> de venta por usuario</li>
+                <li><strong>Desactivación de usuarios</strong> que salen de la empresa</li>
+            </ul>
+
+            <h4>Configuración del CRM</h4>
+            <ul>
+                <li><strong>Campos personalizados</strong> en empresas, contactos y deals</li>
+                <li><strong>Configuración de embudos</strong> de venta personalizados</li>
+                <li><strong>Reglas de automatización</strong> (robots y triggers)</li>
+                <li><strong>Plantillas de documentos</strong> (propuestas, contratos)</li>
+                <li><strong>Catálogo de productos/servicios</strong> de SEGURILAB</li>
+            </ul>
+
+            <h4>Mantenimiento y Optimización</h4>
+            <ul>
+                <li><strong>Limpieza de leads duplicados</strong></li>
+                <li><strong>Revisión de automatizaciones</strong> que no funcionan correctamente</li>
+                <li><strong>Optimización de campos</strong> no utilizados</li>
+                <li><strong>Capacitación al equipo</strong> en nuevas funcionalidades</li>
+                <li><strong>Actualización de integraciones</strong> (WhatsApp, email, etc.)</li>
+            </ul>
+
+            <h4>Reportes y Análisis</h4>
+            <ul>
+                <li><strong>Creación de dashboards personalizados</strong> para gerencia</li>
+                <li><strong>Reportes de ventas</strong> para reuniones comerciales</li>
+                <li><strong>Análisis de rendimiento</strong> del equipo comercial</li>
+                <li><strong>Exportación de datos</strong> para análisis externo</li>
+            </ul>
+
+
+            <div class="info-box">
+                <strong>📋 Documentación adicional:</strong><br>
+                • Manual de usuario para ejecutivos comerciales: https://nube.segurilab.ec:8443/s/XZM6B4ZckP9ixY5<br>
+
+            </div>
+
+            <div class="warning-box">
+                <strong>⚠️ IMPORTANTE:</strong>
+                <ul>
+                    <li>Bitrix24 es un sistema cloud (no requiere servidor propio)</li>
+                    <li>La información comercial es confidencial y sensible</li>
+                    <li>Credenciales de administrador en documento separado</li>
+                    <li>API de WhatsApp requiere renovación anual con Meta</li>
+                </ul>
+            </div>
+
+
+            <!-- SECCIÓN APP DE VIAJES -->
+            <div class="page-break"></div>
+            <h2>SISTEMA DE GESTIÓN DE VIAJES</h2>
+
+            <h3>¿Qué es?</h3>
+            <p>Sistema web desarrollado en Angular + Laravel para gestionar las solicitudes de viajes del personal de
+                SEGURILAB entre las diferentes sedes.</p>
+
+            <div class="info-box">
+                <strong>Acceso:</strong> https://github.com/DanyFJ2001/app_viajes.git<br>
+                <strong>Usuarios:</strong> Todo el personal que requiere viajar entre sedes
+            </div>
+
+            <h3>Funcionalidades:</h3>
+
+            <h4>Solicitud de Viajes</h4>
+            <ul>
+                <li><strong>Formulario de solicitud</strong> con origen, destino, fecha y motivo</li>
+                <li><strong>Sistema de aprobaciones multinivel</strong> (jefe directo → gerencia → administración)</li>
+                <li><strong>Notificaciones automáticas</strong> por email a los aprobadores</li>
+                <li><strong>Estados:</strong> Pendiente, Aprobado, Rechazado, En viaje, Completado</li>
+            </ul>
+
+            <h4>Evaluación de Riesgos</h4>
+            <ul>
+                <li><strong>Matriz de riesgos por destino</strong> (seguridad, clima, accesibilidad)</li>
+                <li><strong>Alertas automáticas</strong> para destinos de alto riesgo</li>
+                <li><strong>Recomendaciones de seguridad</strong> según zona</li>
+            </ul>
+
+            <h4>Control Presupuestario</h4>
+            <ul>
+                <li><strong>Registro de gastos</strong> (transporte, hospedaje, alimentación)</li>
+                <li><strong>Límites presupuestarios</strong> por tipo de viaje</li>
+                <li><strong>Aprobación de gastos extraordinarios</strong></li>
+                <li><strong>Reportes para contabilidad</strong></li>
+            </ul>
+
+            <h4>Reportes</h4>
+            <ul>
+                <li><strong>Historial de viajes</strong> por empleado</li>
+                <li><strong>Gastos totales</strong> por sede/departamento</li>
+                <li><strong>Exportación a Excel</strong> para finanzas</li>
+            </ul>
+
+            <div class="info-box">
+                <strong>📋 Ubicación:</strong><br>
+                • Código fuente: https://github.com/DanyFJ2001/app_viajes.git<br>
+
+            </div>
+
+
+            <!-- SECCIÓN SOPORTE REMOTO -->
+            <div class="page-break"></div>
+            <h2>SOPORTE REMOTO A SUCURSALES</h2>
+
+            <h3>AnyDesk - Acceso Remoto</h3>
+            <p>Se utiliza AnyDesk para dar soporte técnico remoto a las sucursales de Lago Agrio, Michelena y Jipijapa
+                cuando tienen problemas con equipos, sistemas o red.</p>
+
+            <div class="info-box">
+                <strong>Software:</strong> AnyDesk<br>
+
+            </div>
+
+            <h3>Tareas comunes de soporte remoto:</h3>
+
+            <h4>Problemas de Sistemas</h4>
+            <ul>
+                <li><strong>Reseteo de contraseñas</strong> en MedEsp, Bitrix24, Zimbra</li>
+                <li><strong>Instalación de software</strong> médico o administrativo</li>
+                <li><strong>Configuración de impresoras</strong></li>
+                <li><strong>Actualización de sistemas</strong></li>
+                <li><strong>Solución de errores</strong> en aplicaciones</li>
+            </ul>
+
+            <h4>Problemas de Red</h4>
+            <ul>
+                <li><strong>Verificación de conectividad</strong> a internet</li>
+                <li><strong>Reconexión de VPN</strong> entre sedes</li>
+                <li><strong>Reinicio de routers Mikrotik</strong> remotamente</li>
+                <li><strong>Cambio de contraseñas WiFi</strong></li>
+                <li><strong>Pruebas de velocidad</strong> y latencia</li>
+            </ul>
+
+            <h4>Problemas de Hardware</h4>
+            <ul>
+                <li><strong>Diagnóstico remoto</strong> de problemas de PC</li>
+                <li><strong>Guía telefónica</strong> para reconexión de cables</li>
+                <li><strong>Verificación de equipos médicos</strong> conectados a la red</li>
+                <li><strong>Coordinación con proveedores locales</strong> cuando se necesita presencia física</li>
+            </ul>
+
+
+
+
+            <div class="warning-box">
+                <strong>⚠️ NOTA:</strong> Para problemas que requieren presencia física (hardware dañado, cableado,
+                etc.) coordinar con proveedores locales o programar visita desde Quito.
+            </div>
+
+            
+
+</body>
+
+</html>
